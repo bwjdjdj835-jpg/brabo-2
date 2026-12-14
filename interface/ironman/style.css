@@ -1,0 +1,17 @@
+@import url("../v6/style.css");
+
+/* Visual Homem de Ferro: preto, vermelho e dourado, com o reator no logo */
+body{background:radial-gradient(circle at 50% 45%,#3a0c0c,#0a0a10 65%)!important}
+main::before{display:none}
+.card{background:#0b0b11e6;border-color:#b8860b}
+h4{color:#ffd76a}
+.logo{color:#ffe9a8;text-shadow:0 0 14px #ff9f1c}
+.logo small{color:#ffb84d}
+.topo .direita{color:#ffd76a}
+.dot{background:#ffb000;box-shadow:0 0 8px #ffb000}
+.logoBola{border-radius:50%;box-shadow:0 0 22px #ffb000,0 0 40px #ff3b1f55}
+.menu a{border-color:#7a5a12;color:#ffe2a0}
+.menu a.on,.menu a:hover{background:#3a1212;border-color:#ffb000;color:#fff}
+button,input{border-color:#b8860b!important}
+.abas button.on,.modos button.ativo,.acaoModo button.on{background:#7a1a1a!important;border-color:#ffb000!important;box-shadow:0 0 14px #ff3b1f66!important}
+.parar{background:#8a0f1c!important}

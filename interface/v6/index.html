@@ -28,6 +28,15 @@
     <canvas id="esfera3d"></canvas>
     <div id="vistaTela" class="vista"><div class="moldura"><img id="espelho" alt=""><div id="semTela" class="sem">Aguardando a tela do notebook...</div></div></div>
     <canvas id="notebook3d" class="vista"></canvas>
+    <svg class="nos" viewBox="0 0 260 150" aria-hidden="true">
+      <defs><filter id="brilho"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <g stroke="#ffd400" stroke-width="1.8" fill="none" filter="url(#brilho)" class="linhas">
+        <path d="M40 40 Q120 8 220 50"/><path d="M40 40 Q88 118 200 120"/><path d="M220 50 Q236 102 200 120"/>
+      </g>
+      <circle cx="40" cy="40" r="12" fill="#ff3b5c" filter="url(#brilho)" class="no"/>
+      <circle cx="220" cy="50" r="11" fill="#3bd0ff" filter="url(#brilho)" class="no"/>
+      <circle cx="200" cy="120" r="10" fill="#7dff5a" filter="url(#brilho)" class="no"/>
+    </svg>
   </div>
   <div class="acaoModo"><span>AGIR POR:</span>
     <button data-agir="tela">▣ Tela grande</button><button data-agir="notebook" class="on">⌨ Notebook 3D</button><button data-agir="direto">🖥 Direto no PC</button></div>
@@ -56,5 +65,6 @@
   <label class="op"><input type="checkbox" id="tts" checked> Voz do Jarvis</label>
 </aside>
 <div id="aba" hidden><div class="aba-topo"><b id="aba-titulo"></b><button id="aba-fechar">✕ Fechar</button></div><iframe id="aba-frame" allow="autoplay; encrypted-media; fullscreen"></iframe></div>
+<script src="../troca.js"></script>
 <script type="module" src="app.js"></script>
 </body></html>
