@@ -73,6 +73,13 @@ def registrar_projeto(pasta, tipo, pedido, resumo):
         _salvar(dados)
 
 
+def itens_para_interface():
+    """Conversa e projetos salvos, só para mostrar na interface (leitura, pelo canal da janela)."""
+    with _trava:
+        dados = _carregar()
+    return {"conversa": dados["conversa"], "projetos": dados["projetos"]}
+
+
 def projetos():
     """Projetos do mais novo para o mais antigo, com a lista de arquivos atualizada."""
     lista = list(reversed(_carregar()["projetos"]))

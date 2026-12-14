@@ -65,3 +65,10 @@ main>*{position:relative;z-index:1}
 
 /* Campo de pontos e linhas finas atrás do palco (rede.js) */
 .palco #rede{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+
+/* Balão com a memória do ponto clicado (rede.js) */
+#memoria-pop{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(380px,82%);max-height:62%;overflow:auto;background:#06101feb;border:1px solid #1e90ff;border-radius:12px;padding:14px 16px;z-index:5;color:#e8f4ff;font-size:13px;line-height:1.45;box-shadow:0 0 24px #1e90ff55;white-space:pre-wrap}
+#memoria-pop[hidden]{display:none}
+#memoria-pop h5{margin:0 0 8px;color:#7fffd4;font-size:12px;letter-spacing:1px;font-weight:600}
+#memoria-pop p{margin:0}
+#memoria-pop .fechar{position:absolute;right:8px;top:6px;background:none;border:0;color:#bcd8ff;cursor:pointer;font-size:14px}

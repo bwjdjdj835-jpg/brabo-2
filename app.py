@@ -290,6 +290,10 @@ class Jarvis:
         return f"Vou apagar a skill {skill['nome']}. Confirma?"
 
     # ---------- mini tela: navegador do Jarvis dentro da interface ----------
+    def memoria_itens(self):
+        """Memória para os pontos da interface (só leitura)."""
+        return memoria.itens_para_interface()
+
     def contexto_interface(self, aba, url=""):
         """A interface avisa qual aba está na frente e o site da mini tela."""
         self._aba_ativa = str(aba or "jarvis")
