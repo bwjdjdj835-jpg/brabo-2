@@ -62,3 +62,6 @@ main>*{position:relative;z-index:1}
 .nos .linhas{stroke-dasharray:6 8;animation:fluir 1.6s linear infinite}
 @keyframes pulso{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.18);opacity:1}}
 @keyframes fluir{to{stroke-dashoffset:-28}}
+
+/* Campo de pontos e linhas finas atrás do palco (rede.js) */
+.palco #rede{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
